@@ -1,4 +1,4 @@
-Welcome to the TierSpawners wiki!
+This is the wiki page for TierSpawners.
 
 Index:  
 
